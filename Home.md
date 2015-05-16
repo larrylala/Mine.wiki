@@ -1,1 +1,13 @@
-Welcome to the Mine wiki!
+## The Wheel turns, nothing is ever new.
+
+
+### Life
+
+
+
+### Technical
+
+
+
+### Tools
+
