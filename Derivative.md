@@ -65,15 +65,10 @@ cash settlement
 
 * `long`  - `borrow` the money, _Libor_ or _Euribor_ **>** the specified rate, long borrow money by specified rate
 * `short` - `lend` the money,  _Libor_ or _Euribor_ **<** the specified rate, lend rate higher than market rate, will recive money
-* 2-by-5 (or 2X5),  2 months until contract expiration, 5 = 2 +3 ????
+* 2-by-5 (or 2X5, two against five),  2 months until contract expiration
 
 [远期利率协议](http://baike.baidu.com/view/834592.htm)
 
-1X4含义：
-（1）是指即期日（起算日）7.11到和结算日之间为一个月，即为8月11日，但8月11、12为非营业日，结算日则为8月13日，基准日（确定日）为结算日前两天，即8月9日；
-（2）即期日（起算日）到名义贷款到期日之间为4个月。到期日为11月11日。
-
-即期有“当期”“现时”的意思，比如即期汇率 (Spot rate)
 
 **currency forward contract**
 
