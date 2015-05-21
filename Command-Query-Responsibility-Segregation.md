@@ -1,1 +1,0 @@
-[CQRS](http://martinfowler.com/bliki/CQRS.html)

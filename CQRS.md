@@ -1,0 +1,1 @@
+[CQRS](http://martinfowler.com/bliki/CQRS.html) Command Query Responsibility Segregation
