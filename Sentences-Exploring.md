@@ -20,3 +20,5 @@ It works less well for dishes such as char kway teow—Singapore’s hot mess of
 Yet according to Benjamin Wittes, a legal scholar at the Brookings Institution, a **think-tank**
 
 Domain experts use their **jargon** while technical team members have their own language tuned for discussing the domain in terms of design
+
+Translation blunts communication and makes knowledge **crunching** **anemic**
