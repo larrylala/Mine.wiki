@@ -16,3 +16,5 @@ Some newer hawkers have turned to **branding across** multiple centres
 It works less well for dishes such as char kway teow—Singapore’s hot mess of fat rice noodles, **sausage**, **cockles** and bean sprouts
 
  a S$3 bowl of Teochew minced-meat noodles
+
+Yet according to Benjamin Wittes, a legal scholar at the Brookings Institution, a **think-tank**
