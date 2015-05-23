@@ -4,16 +4,6 @@
   * 正复为奇，善者为妖
 
 
-### Technical
-
-
-
-### Tools
-
-### Notes
-* [Derivatives](Derivative.md)
-
-
 
 
 __The Wheel turns, nothing is ever new.__
