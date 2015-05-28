@@ -1,3 +1,6 @@
+
+The **burndown**   (chart) is **flat-lining** a bit – hopefully this is because some ‘remaining estimate’ numbers haven’t been updated
+
 rich individuals who put money directly into **fledgling** companies
 
 investing is often a case of “**spray and pray**”.
