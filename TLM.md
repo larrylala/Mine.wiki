@@ -1,7 +1,7 @@
 
 ### How it work
 * Akka is a toolkit and runtime for building highly concurrent, distributed, and resilient message-driven applications on the JVM
-* The mechanism of the calculation process base on Finite state machine, it provide the expandability
+* The mechanism of the calculation process base on Finite state machine, it be employed to obtain the expandability
 * the calculation can be extend by Groovy or JavaScript
 * for each script, must have a function which named __doIt__ and return a String as result
 * the return value defined by class __com.tms.calculator.scripts.CalStates__ , an exception will raise if return value not predefined
