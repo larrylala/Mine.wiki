@@ -26,9 +26,9 @@ All scripts to be stored in database, changes log also.
     CalEngineHolder.init();
 
     CalEngine calEngine = CalEngineHolder.start();
-`calEngine.run();`
-`calEngine = calEngine.moveNext();   // find next step by previous state which by last run`
-...
-`if(calEngine instanceOf CompletedCalEngine ){`
- `//finish`
-`}`
+    calEngine.run();
+    calEngine = calEngine.moveNext();   // find next step by previous state which by last run
+    ...
+    if(calEngine instanceOf CompletedCalEngine ){
+        //finish
+    }
