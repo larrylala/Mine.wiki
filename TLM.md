@@ -23,19 +23,11 @@ All scripts to be stored in database, changes log also.
 
 ### How To start the calculation:
 
-``
-CalEngineHolder.init();
-
-CalEngine calEngine = CalEngineHolder.start();
-
-calEngine.run();
-
-calEngine = calEngine.moveNext();   // find next step by previous state which by last run
-
+`CalEngineHolder.init();`
+`CalEngine calEngine = CalEngineHolder.start();`
+`calEngine.run();`
+`calEngine = calEngine.moveNext();   // find next step by previous state which by last run`
 ...
-
-if(calEngine instanceOf CompletedCalEngine ){
-
- //finish
-
-}``
+`if(calEngine instanceOf CompletedCalEngine ){`
+ `//finish`
+`}`
