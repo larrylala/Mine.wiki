@@ -1,5 +1,5 @@
 
-### How it work
+### How it works
 * Akka is a toolkit and runtime for building highly concurrent, distributed, and resilient message-driven applications on the JVM
 * The mechanism of the calculation process base on Finite state machine, it be employed to obtain the expandability
 * the calculation can be extend by Groovy or JavaScript
