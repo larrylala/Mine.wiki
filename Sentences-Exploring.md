@@ -1,3 +1,4 @@
+in the course of
 
 The **burndown**   (chart) is **flat-lining** a bit – hopefully this is because some ‘remaining estimate’ numbers haven’t been updated
 
