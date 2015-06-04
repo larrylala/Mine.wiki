@@ -1,3 +1,11 @@
+I can catch **tip** on sleep if necessary during the day
+
+
+something halfway would be better
+so, would youlimit be say $950
+
+is it easy to get around?
+
 in the course of
 
 The **burndown**   (chart) is **flat-lining** a bit – hopefully this is because some ‘remaining estimate’ numbers haven’t been updated
