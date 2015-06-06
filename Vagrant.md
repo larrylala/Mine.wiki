@@ -1,0 +1,1 @@
+[Why Vagrant](http://docs.vagrantup.com/v2/why-vagrant/)
