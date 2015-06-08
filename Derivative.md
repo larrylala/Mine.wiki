@@ -10,7 +10,7 @@ A **Derivative** is a **security** that derives its value from the value or retu
 
 **forward contract**
 **futures contract**
-**swap** a series of forward contracts, e.g. plain va
+**swap** a series of forward contracts, e.g. plain vanilla
 
 * call option
 * put option
@@ -76,7 +76,5 @@ cash settlement
 
 ---
 
-
-
-
+**Marking to market** is the term used to describe the process of adjusting the value of an asset to reflect the price you’d get for it if you sold it right now.
 
