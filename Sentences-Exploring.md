@@ -2,7 +2,7 @@ I can catch **tip** on sleep if necessary during the day
 
 
 something halfway would be better
-so, would youlimit be say $950
+so, would you limit be say $950
 
 is it easy to get around?
 
