@@ -72,9 +72,38 @@ cash settlement
 
 **currency forward contract**
 
+**haircut**  垫头 金融学术上他指的是“证券的市场价值与其抵押价值之间的差额。在出现清理抵押品的要求时，资金的放款方通常采用垫头来保护他免受证券市场价值下降所带来的风险，与保证金的应用很相似，故我们经常用margin来表示垫头。
 
-
----
+## Future
 
 **Marking to market** is the term used to describe the process of adjusting the value of an asset to reflect the price you’d get for it if you sold it right now.
 
+price limits
+
+initial margin
+
+variation margin, must pay in 24 hours after margin call
+
+maintenance margin
+[期货杠杆](http://wenda.chinabaike.com/z/shenghuo/20131123/700153.html)
+
+conversion factor 转换因子
+当合约到期进行实物交割时，可用于交割的债券包括一系列符合条件的国债品种，其票面利率、到期时间等各不相同，因此必须确认各种可交割国债和期货标的名义国债之间的转换比例，这个比例就是通常所说的转换因子（conversion factors, CF）
+
+Cheapest to Deliver bond (CTD) 
+
+**multiplier**
+The contract specifications for futures markets include the minimum price change (known as the tick size), and the point value or multiplier, with which the value per minimum price change (tick) can be calculated. Continuing with the previous example, the tick size for the EUR is 0.0001, and the multiplier is $ 125000, so the value per tick is calculated as 0.0001 X $ 125000 = $ 12.50 per tick. This means that for every 0.0001 in price change, a trade's profit or loss would change by $ 12.50
+
+## Option
+**long | short**   combine  **call | put** ,  
+* long call - buyer **of** a call, right to buy.
+* short call - the writer of a call, obligation to sell
+
+in the | out of | at the  **money**                 
+
+**interest rate cap** is a series of interest rate call options, haveing expiration dates that correspond to the reset dates on a **floating-rate** loan.   each option in a cap called a _caplet_
+**利率上限**是指买卖双方就未来某一时期商定一个固定利率作为利率上限，如果协议规定的市场利率(通常为LIBOR)超过上限利率，则由卖方将市场利率与上限利率的差额支付给买方，但买方在协议签订时，必须支付卖方一定费用。
+具有浮动利率负债的债务人，或具有固定利率存款的债权人，为防止利率风险，固定债务(权)的支出(或收入)，常使用这一工具，以规避风险，核算成本。
+
+**interest rate floor** 
