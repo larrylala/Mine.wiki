@@ -100,10 +100,17 @@ The contract specifications for futures markets include the minimum price change
 * long call - buyer **of** a call, right to buy.
 * short call - the writer of a call, obligation to sell
 
-in the | out of | at the  **money**                 
+in the | out of | at the  **money**    
+
+**interest rate options**      VS **FRA**
+       
 
 **interest rate cap** is a series of interest rate call options, haveing expiration dates that correspond to the reset dates on a **floating-rate** loan.   each option in a cap called a _caplet_
 **利率上限**是指买卖双方就未来某一时期商定一个固定利率作为利率上限，如果协议规定的市场利率(通常为LIBOR)超过上限利率，则由卖方将市场利率与上限利率的差额支付给买方，但买方在协议签订时，必须支付卖方一定费用。
-具有浮动利率负债的债务人，或具有固定利率存款的债权人，为防止利率风险，固定债务(权)的支出(或收入)，常使用这一工具，以规避风险，核算成本。
+具有浮动利率负债的债务人，或具有固定利率存款的债权人，为防止利率风险，固定债务(权)的支出(或收入)，常使用这一工具，以规避风险，核算成本。 **百分比** 形式定义 cap and floor
 
 **interest rate floor** 
+
+**interest rate collar** 利率两头封 combines a cap and a floor.
+in terms of cap no limition, using collar to reduce the risk of cap increase.
+Issuer long a cap and short a floor.
