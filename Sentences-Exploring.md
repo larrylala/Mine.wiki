@@ -1,3 +1,8 @@
+Cheapest-to-Deliver Bond 最廉交割债券 简称CTD，由于在债券期货中，有很多种可交割的债券，而现货指的是在所有可交割的债券中，所挑选出最可能被交割的债券，此称作最廉交割债券。
+in bond to 保税运至
+in bond adv.(进口货物)在关栈中
+indexed bond (stabilized bond) 指数化债券
+
 I can catch **tip** on sleep if necessary during the day
 
 
