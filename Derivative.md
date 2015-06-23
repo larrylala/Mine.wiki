@@ -114,3 +114,13 @@ in the | out of | at the  **money**
 **interest rate collar** 利率两头封 combines a cap and a floor.
 in terms of cap no limition, using collar to reduce the risk of cap increase.
 Issuer long a cap and short a floor.
+
+option value= intrinsic value + time value
+
+minimum & maximum values of
+* European options
+* Amercian options
+
+Q:__Maximum value of European put__ ?
+
+
