@@ -136,12 +136,16 @@ Q:__Maximum value of European put__ ?
 * same currency
 * Net interest is paid by the one who owes it.
 
-from the point of fixed-rate payer. 
+from the point of **fixed-rate payer**. 
+
 (net fixed rate payment)t = (swap fixed rate -LIBORt-1)(number of days/360)(notional principal)
 
-__t__  current
-__360_ may 365
+*__t__  current
+*__360_ may 365
 
 the result 
 * positive, fixed-rate payer owes.
 * negative , receives 
+
+## Equity Swaps
+a portfolio manager might enter into a **1-year** **quarterly-pay** **S&P 500 index** and agree to **receive **a fixed rate. to reduce equity risk. if index return is negative, he receive the **percentage **
