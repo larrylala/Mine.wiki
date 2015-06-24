@@ -123,4 +123,25 @@ minimum & maximum values of
 
 Q:__Maximum value of European put__ ?
 
+## SWAP
 
+### Currency swap
+* Notional principal swapped at initiation (different currency)
+* Full interest paymentat each settlement, different currency
+* Notional principal is swapped again at termination
+
+### Interest rate swaps
+* fix vs floating
+* no principal is swapped
+* same currency
+* Net interest is paid by the one who owes it.
+
+from the point of fixed-rate payer. 
+(net fixed rate payment)t = (swap fixed rate -LIBORt-1)(number of days/360)(notional principal)
+
+__t__  current
+__360_ may 365
+
+the result 
+* positive, fixed-rate payer owes.
+* negative , receives 
