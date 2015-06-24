@@ -148,4 +148,4 @@ the result
 * negative , receives 
 
 ## Equity Swaps
-a portfolio manager might enter into a **1-year** **quarterly-pay** **S&P 500 index** and agree to **receive **a fixed rate. to reduce equity risk. if index return is negative, he receive the **percentage **
+a portfolio manager might enter into a **1-year** **quarterly-pay** **S&P 500 index** and agree to **receive** a fixed rate. to reduce equity risk. if index return is negative, he receive the **percentage**
