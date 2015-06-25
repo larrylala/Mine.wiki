@@ -6,3 +6,4 @@
 * commodities
 * other (fine wines/stamps/automobils/antique furniture/art...)
 
+[杠杆收购](http://wiki.mbalib.com/wiki/%E6%9D%A0%E6%9D%86%E6%94%B6%E8%B4%AD)
