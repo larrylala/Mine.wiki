@@ -1,5 +1,7 @@
 **Alternative Investments** asset classes that fall outside the traditional definitions of stocks and bonds.
 
+higher management fees often with incentive fees based on performance.
+
 * hedge funds
 * private equity (Venture Captial(VC)/Leveraged buyout(LBO))
 * real estate
