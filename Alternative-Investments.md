@@ -20,8 +20,8 @@ higher management fees often with incentive fees based on performance.
 ** notice period
 * A **Fund of funds**(基金的基金) : investment company that invests in hedge fund. smaller investors, diversification among hedge fund strategies
 * strategies: 
-     >event-driven strategies
-    >* relative value strategies
+    event-driven strategies
+    relative value strategies
 * Macro strategies
 * Equity hedge fund strategies: seek to profit 
 * Market neutral- long undervalued, short overvalued, fundamental or technical analysis 
