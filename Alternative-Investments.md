@@ -3,12 +3,10 @@
 higher management fees often with incentive fees based on performance.
 
 * hedge funds
-* private equity (Venture Captial(VC)/Leveraged buyout(LBO))
+* private equity (Venture Captial(VC)/Leveraged buyout(LBO) [杠杆收购](http://wiki.mbalib.com/wiki/%E6%9D%A0%E6%9D%86%E6%94%B6%E8%B4%AD))
 * real estate
 * commodities
 * other (fine wines/stamps/automobils/antique furniture/art...)
-
-[杠杆收购](http://wiki.mbalib.com/wiki/%E6%9D%A0%E6%9D%86%E6%94%B6%E8%B4%AD)
 
 * Servivorship bias
 * Backfill bias
@@ -21,3 +19,13 @@ higher management fees often with incentive fees based on performance.
 ** lockup period
 ** notice period
 * A **Fund of funds**(基金的基金) : investment company that invests in hedge fund. smaller investors, diversification among hedge fund strategies
+* strategies: 
+* event-driven strategies
+* relative value strategies
+* Macro strategies
+* Equity hedge fund strategies: seek to profit 
+* Market neutral- long undervalued, short overvalued, fundamental or technical analysis 
+* Fundamental growth
+* Fundamental value: undervalued by fundamental analysis
+* Quantitative directional: technical analysis
+* short bias: employ predominantly short position in overvalued equities
