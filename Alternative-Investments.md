@@ -9,3 +9,15 @@ higher management fees often with incentive fees based on performance.
 * other (fine wines/stamps/automobils/antique furniture/art...)
 
 [杠杆收购](http://wiki.mbalib.com/wiki/%E6%9D%A0%E6%9D%86%E6%94%B6%E8%B4%AD)
+
+* Servivorship bias
+* Backfill bias
+
+### Hedge Funds
+* return objectives: absolute basis(e.g. 10%) or relative basis
+* less regulated
+* less liquid
+* restrictions on redemptions
+** lockup period
+** notice period
+* A **Fund of funds** : smaller investors
