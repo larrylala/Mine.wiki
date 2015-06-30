@@ -20,4 +20,4 @@ higher management fees often with incentive fees based on performance.
 * restrictions on redemptions
 ** lockup period
 ** notice period
-* A **Fund of funds** : smaller investors
+* A **Fund of funds**(基金的基金) : investment company that invests in hedge fund. smaller investors, diversification among hedge fund strategies
