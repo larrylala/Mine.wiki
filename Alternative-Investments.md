@@ -36,8 +36,10 @@ higher management fees often with incentive fees based on performance.
 
 LBOs : MBO /MBI ;  BO:buyouts  BI:buy-ins ins means replace the management
 
-clawback
+**clawback**
 
+
+**vulture investor**
 
 
  
