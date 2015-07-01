@@ -29,3 +29,15 @@ higher management fees often with incentive fees based on performance.
 * Fundamental value: undervalued by fundamental analysis
 * Quantitative directional: technical analysis
 * short bias: employ predominantly short position in overvalued equities
+
+**Leg**  [Leg](http://financial-dictionary.thefreedictionary.com/leg) e.g. in swap, fix-floating, 2 legs of swap
+
+**mezzanine**  [Mezzanine financing](http://www.investopedia.com/terms/m/mezzaninefinancing.asp)
+
+LBOs : MBO /MBI ;  BO:buyouts  BI:buy-ins ins means replace the management
+
+clawback
+
+
+
+ 
