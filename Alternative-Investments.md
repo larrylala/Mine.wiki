@@ -42,4 +42,15 @@ LBOs : MBO /MBI ;  BO:buyouts  BI:buy-ins ins means replace the management
 **vulture investor**
 
 
+**Commodity futures pricing**
+
+Convenience yield
+
+contango / backwardation
+
+Roll yield / Collateral yield
+
+Change in spot prices
+
+
  
