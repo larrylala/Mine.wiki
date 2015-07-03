@@ -52,5 +52,11 @@ Roll yield / Collateral yield
 
 Change in spot prices
 
+**Hedge fund fees**
 
+'2 and 20'  or '2 plus,'
+
+hurdle rate / hard hurdle rate
+
+high water mark
  
