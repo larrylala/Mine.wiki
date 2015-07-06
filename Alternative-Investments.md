@@ -44,11 +44,13 @@ LBOs : MBO /MBI ;  BO:buyouts  BI:buy-ins ins means replace the management
 
 **Commodity futures pricing**
 
-Convenience yield
+Convenience yield 便利收益率. 在期货合约有效期间，商品短缺的可能性越大，则便利收益就越高
 
 contango / backwardation
 
-Roll yield / Collateral yield
+Roll yield , possitive when backwardation; negative when contango
+
+Collateral yield
 
 Change in spot prices
 
