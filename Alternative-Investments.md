@@ -61,4 +61,7 @@ Change in spot prices
 hurdle rate / hard hurdle rate
 
 high water mark
+
+
+[key rate duration](http://www.investopedia.com/terms/k/keyrateduration.asp)
  
