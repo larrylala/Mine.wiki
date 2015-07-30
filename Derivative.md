@@ -102,7 +102,7 @@ The contract specifications for futures markets include the minimum price change
 
 in the | out of | at the  **money**    
 
-**interest rate options**      VS **FRA**
+**interest rate options**      VS **FRA**    [reference](http://www.investopedia.com/exam-guide/cfa-level-1/derivatives/interest-rate-options-versus-fras-forward-rate-agreements.asp)
        
 
 **interest rate cap** is a series of interest rate call options, haveing expiration dates that correspond to the reset dates on a **floating-rate** loan.   each option in a cap called a _caplet_
