@@ -19,6 +19,8 @@ A **Derivative** is a **security** that derives its value from the value or retu
 **CDS** **S** - swap an insurance contract against _default_
 **A credit spread option**   when we say spread,  is that always relate to   _yield_?
 
+In finance, **a credit spread**, or net credit spread, involves a purchase of one option and a sale of another option in the same class and expiration but different strike price
+
 ---
 **Arbitrage**
 
