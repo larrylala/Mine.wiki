@@ -67,7 +67,9 @@ cash settlement
 
 * `long`  - `borrow` the money, _Libor_ or _Euribor_ **>** the specified rate, long borrow money by specified rate
 * `short` - `lend` the money,  _Libor_ or _Euribor_ **<** the specified rate, lend rate higher than market rate, will recive money
-* 2-by-5 (or 2X5, two against five),  2 months until contract expiration
+* 2-by-5 (or 2X5, two against five),  2 months until contract expiration 5个月后起息日， 7个月后结算。
+* 贴现方式计算
+
 
 [远期利率协议](http://baike.baidu.com/view/834592.htm)
 
